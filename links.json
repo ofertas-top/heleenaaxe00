@@ -3,5 +3,15 @@
     "nome": "Achadinhos do Dia",
     "descricao": "Ofertas selecionadas a dedo, todos os dias."
   },
-  "produtos": []
+  "produtos": [
+    {
+      "id": "mxa0asy6",
+      "nome": "Perfume Kuf Rose Diamond Edition Feminino 100ml Importado",
+      "link": "https://meli.la/2bEkFSe",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_749849-MLA116718866519_082026-F.webp",
+      "preco": "R$ 349 , 90",
+      "precoAntigo": "R$ 126",
+      "criadoEm": "2026-12-05T06:03:13.038Z"
+    }
+  ]
 }
