@@ -3,5 +3,15 @@
     "nome": "Achadinhos do Dia",
     "descricao": "Ofertas selecionadas a dedo, todos os dias."
   },
-  "produtos": []
+  "produtos": [
+    {
+      "id": "mxsbupcy",
+      "nome": "Árvore De Natal 2.10 Metros 600 Galhos Grande Tradicional Luxo Cor Verde PREMIUM Sambalelê",
+      "link": "https://meli.la/26H2BVo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_723530-MLA118352961513_092026-F.webp",
+      "preco": "R$ 79 , 99",
+      "precoAntigo": "R$ 199 , 90",
+      "criadoEm": "2026-12-18T01:46:28.450Z"
+    }
+  ]
 }
